@@ -1,0 +1,13 @@
+{
+  "name": "techtwist-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npm run build && python serve.py 8080",
+    "start": "python serve.py 8080"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
